@@ -1,7 +1,6 @@
 {
-  "pack": {
-    "description": "Pride Axe Texture Pack",
-    "min_format": [97, 1],
-    "max_format": [97, 1]
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "minecraft:item/pride_axe"
   }
 }
