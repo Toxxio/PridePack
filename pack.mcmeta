@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "description": "Pride Sword Texture Pack",
+    "pack_format": 64,
+    "supported_formats": [46, 99],
+    "min_format": 46,
+    "max_format": 99
+  }
+}
